@@ -1,0 +1,941 @@
+{
+  "version": 1,
+  "books": [
+    {
+      "id": "emberwing-chronicles",
+      "title": "The Emberwing Chronicles",
+      "subtitle": "Book One of the Shattered Coast",
+      "author": "Wren Halloway",
+      "genre": "Epic Fantasy",
+      "cover": 0,
+      "goalWords": 5000,
+      "createdAt": 1764115200000,
+      "updatedAt": 1765660800000,
+      "chapters": [
+        {
+          "id": "ch1",
+          "title": "The Cartographer's Apprentice",
+          "content": "The wind off the Emberfall Range always smelled of cold iron and warm bread. Elara Veyne had learned to read it the way other people read the morning sky\u2014by the taste of it, the weight. Today it promised snow by noon and, somewhere beneath the snow, trouble.\n\nHighreach Observatory stood where the world ran out of road. Its great brass lens leaned into the valley like a listening ear, and from the gallery where Elara worked, the Shattered Sea was only a rumour of light at the edge of everything.\n\nShe had been copying the same coastline for three days. It was an old survey, older than her father, and it disagreed with her.\n\n*The bay is wrong,* she thought, not for the first time. *The bay has moved.*\n\n---\n\nThe Starcompass lay in its velvet cradle, a disc of tarnished brass no wider than a teacup. It had no needle. It had no markings except a ring of tiny, unfamiliar stars, and a scratch near the rim that looked like a signature.\n\nOrla Thane set it on the map without ceremony.\n\n\"Tell me what you see,\" the High Cartographer said.\n\n\"I see a compass that doesn't work.\"\n\n\"That is because you are looking at it like a sailor.\" Orla tapped the blank space south of Saltmere. \"Look at it like a cartographer. What is missing?\"\n\nThe brass grew warm under Elara's thumb. On the vellum, a line appeared\u2014thin as a hair, dark as a decision\u2014running from Saltmere Harbor into the empty sea.\n\nThe old woman went very still.\n\n\"Where does it go?\" Elara asked.\n\n\"That,\" Orla said, \"is the question your father died asking.\"\n\n---\n\nBy evening the snow had come. Elara was alone in the west gallery when the compass spoke again.\n\nIt did not point. It pulled. There was a place southeast of the Cinderwaste where the blank sea should have been, and the compass wanted her to look at it. Wanted, not pointed. She had never known brass to want anything.\n\nThen, faint through the stone, a bell began to toll.\n\nHighreach had no bell.\n\nSomewhere below, in a harbour twelve leagues away, a bell that had not rung in forty years was calling her name.\n",
+          "createdAt": 1764115200000,
+          "updatedAt": 1765657200000
+        },
+        {
+          "id": "ch2",
+          "title": "A Debt of Salt",
+          "content": "Saltmere Harbor smelled of tar, fried fish, and the kind of luck that keeps a plank from rotting. Elara arrived at low tide, when the stilt houses leaned together like old women trading secrets.\n\nFen was waiting on the pier with a bag over his shoulder and a lockpick behind his ear.\n\n\"I'm not going back,\" he said, before she could speak.\n\n\"You're fourteen.\"\n\n\"I'm nearly fifteen, and you're nearly in trouble. Those are practically the same thing.\"\n\nShe should have sent him home. She would remember that later, when the bells were ringing and the ash-glass was warm and nothing could be sent home again.\n\n---\n\nKaelen Draek found her at the Lantern Pier, where the tide was doing its best to drown the moon.\n\nHe had a lacquer case under one arm and the sort of smile that had been practised in front of a mirror. \"Elara Veyne,\" he said. \"The Guild's youngest apprentice. I expected someone taller.\"\n\n\"And you're the Court's errand boy,\" she said. \"I expected someone with better boots.\"\n\nThe smile did not move. \"I have a passage south. You have a compass. The sea is wide and the autumn is short. Shall we be enemies in comfort, or awkward allies in a leaky boat?\"\n\nBehind him, the harbour bell hung beneath nine feet of water, silent and patient.\n\n---\n\nThey left at dawn on a salt-crusted sloop called the *Marrow*. Kaelen's case sat between them like a third passenger. When Elara asked what was inside, he said, \"A family heirloom,\" and looked at the horizon as if it had personally offended him.\n\nThe compass warmed against her ribs. Fen was asleep in the bow, his pick still behind his ear. The Cinderwaste was a smudge of grey on the southern horizon, and there was a storm coming that had not decided yet what kind of storm it wanted to be.\n\n\"Your father drew the first map of the ash roads,\" Kaelen said at last. \"Did you know that?\"\n\nThe world tipped, very slightly, and then steadied.\n\n\"No,\" Elara said. \"But I'm beginning to.\"\n",
+          "createdAt": 1764201600000,
+          "updatedAt": 1765653600000
+        },
+        {
+          "id": "ch3",
+          "title": "The Glasswood Remembers",
+          "content": "The Glasswood did not welcome visitors. It tolerated them, the way an old cat tolerates weather.\n\nMaris Veyne was waiting at the orchard gate, gloves on, shears in hand, as if her daughter had gone out for bread and come back with a legend.\n\n\"You found it,\" she said.\n\n\"You knew it was there.\"\n\n\"I knew the compass was looking for something.\" Maris cut a dead branch and did not look up. \"I hoped it would take longer.\"\n\nThe orchard was full of old light. It moved under the bark of the glass trees, slow and amber, like something remembering a summer. Elara used to think it was a trick of the sap. Now she was not sure anything in the Glasswood was a trick.\n\n---\n\nRowan met them at the Chime Bridge, bow unstrung, poetry book tucked under his arm.\n\n\"Your brother is in the boat,\" he said.\n\n\"Your cousin is a menace,\" Elara said.\n\n\"That too.\" He looked at Kaelen, at the lacquer case, at the compass in her hand. \"You're going to the Cinderwaste.\"\n\n\"Are you going to try to stop me?\"\n\n\"No.\" Rowan stepped aside. \"I'm going to come with you, and then I'm going to say I told you so. In that order.\"\n\nThe trees chimed above them, a sound like a hundred small bells. For a moment Elara could see her father standing at the far end of the bridge\u2014brown coat, grey hair, one hand raised\u2014and then the light moved, and he was only glass.\n\n\"Your father walked this way,\" Maris said quietly. \"He said the wood remembered him. I told him not to trust what a tree remembers.\"\n\nShe pressed something into Elara's hand: the missing corner of Torin's last map. It was warm from her pocket, and it smelled of ink and rain.\n\n\"Finish it,\" her mother said. \"Then come back, and tell me what he found.\"\n\n---\n\nThey left the Glasswood at dusk. On the ridge, Elara looked back once. The orchard light was a constellation under the trees, and her mother was a small dark figure at the gate, not waving.\n\nThe Starcompass turned in her palm. South, southeast, toward the ash. Fen was already sketching something in his notebook. Kaelen was watching her with a scholar's hunger, and Rowan was quoting poetry at the stars.\n\nElara Veyne opened her father's map, and for the first time in ten years, the blank spaces looked like answers.\n",
+          "createdAt": 1764288000000,
+          "updatedAt": 1765650000000
+        }
+      ],
+      "entities": [
+        {
+          "id": "elara",
+          "type": "character",
+          "name": "Elara Veyne",
+          "summary": "A cartographer's apprentice who can draw roads that do not exist yet.",
+          "description": "Elara has spent nineteen years at the edge of other people's maps. She mixes ink better than she mixes at parties, and she has a bad habit of asking exactly the question everyone has agreed not to answer.\n\nWhen the Starcompass wakes in her hands, Elara begins to suspect that the blank places on her mother's old charts are not empty at all. They are waiting.",
+          "tags": [
+            "protagonist",
+            "cartographer",
+            "lantern guild"
+          ],
+          "avatar": null,
+          "fields": {
+            "role": "Cartographer's Apprentice",
+            "age": "19",
+            "pronouns": "she / her",
+            "appearance": "Ink-stained cuffs, storm-grey eyes, a red scarf she never washes.",
+            "personality": "Curious to a fault, stubborn in quiet ways, kinder than she lets on.",
+            "motivation": "To finish the one map her father left incomplete."
+          },
+          "createdAt": 1764115260000,
+          "updatedAt": 1765660680000
+        },
+        {
+          "id": "torin",
+          "type": "character",
+          "name": "Torin Veyne",
+          "summary": "Elara's father. Archivist of the Lantern Guild, presumed lost on the Long Survey.",
+          "description": "Torin taught Elara that a coastline is only a rumour the sea agrees to repeat. Ten years ago he sailed south with the Guild's oldest survey and did not come back.\n\nMaris keeps his coat on the hook by the door. Fen keeps his sextant under the bed. No one keeps his questions.",
+          "tags": [
+            "family",
+            "archivist",
+            "lost"
+          ],
+          "avatar": null,
+          "fields": {
+            "role": "Archivist of the Lantern Guild",
+            "age": "46",
+            "pronouns": "he / him",
+            "appearance": "Tall, salt-grey hair, a mapmaker's squint.",
+            "personality": "Patient, distracted, incapable of leaving a blank corner blank.",
+            "motivation": "To chart the roads beneath the Shattered Sea."
+          },
+          "createdAt": 1764115320000,
+          "updatedAt": 1765660560000
+        },
+        {
+          "id": "maris",
+          "type": "character",
+          "name": "Maris Veyne",
+          "summary": "Elara's mother. Keeper of the glass orchard in the Glasswood.",
+          "description": "Maris can grow a cutting from a tree that died a century ago. She does not believe in fate, but she does believe in soil, weather, and the stories you tell a plant while it takes root.\n\nShe recognised the Starcompass the moment Elara unwrapped it. She has not yet said so.",
+          "tags": [
+            "family",
+            "botanist",
+            "glasswood"
+          ],
+          "avatar": null,
+          "fields": {
+            "role": "Keeper of the Glasswood Orchard",
+            "age": "44",
+            "pronouns": "she / her",
+            "appearance": "Sun-lined, sure-handed, always a little moss under her nails.",
+            "personality": "Warm, exacting, allergic to sentiment in front of witnesses.",
+            "motivation": "To keep the Glasswood\u2014and her children\u2014alive."
+          },
+          "createdAt": 1764115380000,
+          "updatedAt": 1765660440000
+        },
+        {
+          "id": "fen",
+          "type": "character",
+          "name": "Fen Veyne",
+          "summary": "Elara's younger brother. A fourteen-year-old tinkerer with a talent for locks.",
+          "description": "Fen takes things apart to find out what they are for. This has cost the family three kettles, a clock, and most of their patience.\n\nHe has decided he is coming on the journey. He has also decided not to mention this yet.",
+          "tags": [
+            "family",
+            "tinkerer"
+          ],
+          "avatar": null,
+          "fields": {
+            "role": "Apprentice Tinkerer",
+            "age": "14",
+            "pronouns": "he / him",
+            "appearance": "Freckles, bandaged fingers, pockets full of screws.",
+            "personality": "Restless, funny, braver than he looks.",
+            "motivation": "To build something that matters before he is grown."
+          },
+          "createdAt": 1764115440000,
+          "updatedAt": 1765660320000
+        },
+        {
+          "id": "aldous",
+          "type": "character",
+          "name": "Aldous Veyne",
+          "summary": "The Veyne patriarch. A retired admiral with a lantern-lit house and a long memory.",
+          "description": "Aldous keeps the family accounts in a ledger bound in sailcloth. He has not forgiven the sea for taking his son, and he has not forgiven himself for letting Torin go.\n\nHe would call the family a compass. Everyone else would call it a storm with dinner.",
+          "tags": [
+            "family",
+            "admiral",
+            "house veyne"
+          ],
+          "avatar": null,
+          "fields": {
+            "role": "Retired Admiral of the Lantern Fleet",
+            "age": "72",
+            "pronouns": "he / him",
+            "appearance": "White beard, brass-buttoned coat, hands like harbour rope.",
+            "personality": "Proud, gruff, secretly superstitious.",
+            "motivation": "To leave House Veyne standing when he is gone."
+          },
+          "createdAt": 1764115500000,
+          "updatedAt": 1765660200000
+        },
+        {
+          "id": "seraphine",
+          "type": "character",
+          "name": "Seraphine Veyne",
+          "summary": "Aldous's wife. An astronomer who taught Elara to read the stars as a second alphabet.",
+          "description": "Seraphine remembers the sky before the ash-fall. On clear nights she sets two cups of tea on the observatory step\u2014one for herself, one for whoever needs to be quiet beside her.\n\nShe gave Elara her first notebook. She has never asked for it back.",
+          "tags": [
+            "family",
+            "astronomer"
+          ],
+          "avatar": null,
+          "fields": {
+            "role": "Astronomer Emerita",
+            "age": "70",
+            "pronouns": "she / her",
+            "appearance": "Silver braids, star-chart shawls, a laugh like a struck bell.",
+            "personality": "Gentle, wickedly observant, quietly certain.",
+            "motivation": "To see the winter constellations named again."
+          },
+          "createdAt": 1764115560000,
+          "updatedAt": 1765660080000
+        },
+        {
+          "id": "maelis",
+          "type": "character",
+          "name": "Maelis Ashgrove",
+          "summary": "Torin's sister and an envoy to the Ashen Court. She keeps two sets of truths.",
+          "description": "Maelis was the first of the Veynes to cross the Cinderwaste and come back. The Court calls her the Salt-Spun. The Guild calls her a complication.\n\nShe calls herself a woman trying to keep her family out of a war it has already joined.",
+          "tags": [
+            "family",
+            "envoy",
+            "ashgrove",
+            "ashen court"
+          ],
+          "avatar": null,
+          "fields": {
+            "role": "Envoy to the Ashen Court",
+            "age": "43",
+            "pronouns": "she / her",
+            "appearance": "Ash silk, a glass pin at her throat, eyes that give nothing away.",
+            "personality": "Composed, strategic, a dangerous person to underestimate.",
+            "motivation": "To broker a peace no one has admitted wanting."
+          },
+          "createdAt": 1764115620000,
+          "updatedAt": 1765659960000
+        },
+        {
+          "id": "corvin",
+          "type": "character",
+          "name": "Corvin Ashgrove",
+          "summary": "Maelis's husband. A salt merchant with a smile that closes three deals at once.",
+          "description": "Corvin has a ship, a warehouse, and several opinions about who should own the harbour. He married into the Veyne temper and learned to navigate it the way he navigates a squall: tack early, talk little, bring gifts.\n\nHe is the reason the family still eats in the same room at midwinter.",
+          "tags": [
+            "family",
+            "merchant",
+            "ashgrove"
+          ],
+          "avatar": null,
+          "fields": {
+            "role": "Salt Merchant",
+            "age": "47",
+            "pronouns": "he / him",
+            "appearance": "Broad, sun-browned, always one ring too many.",
+            "personality": "Genial, calculating, generous when it suits him.",
+            "motivation": "To turn a modest fortune into an unassailable one."
+          },
+          "createdAt": 1764115680000,
+          "updatedAt": 1765659840000
+        },
+        {
+          "id": "rowan",
+          "type": "character",
+          "name": "Rowan Ashgrove",
+          "summary": "Elara's cousin. A Glasswood ranger with a quiet fondness for impossible things.",
+          "description": "Rowan knows every deer path in the Glasswood and refuses to admit it. He carries a hunter's bow he rarely strings and a book of poetry he pretends is a hunting manual.\n\nWhen Elara needs someone who can walk into the dark without needing a map, she asks Rowan.",
+          "tags": [
+            "family",
+            "ranger",
+            "glasswood"
+          ],
+          "avatar": null,
+          "fields": {
+            "role": "Glasswood Ranger",
+            "age": "22",
+            "pronouns": "he / him",
+            "appearance": "Tall, wind-burned, sap on his boots.",
+            "personality": "Easygoing, watchful, steadier than he believes.",
+            "motivation": "To protect the places maps cannot describe."
+          },
+          "createdAt": 1764115740000,
+          "updatedAt": 1765659720000
+        },
+        {
+          "id": "kaelen",
+          "type": "character",
+          "name": "Kaelen Draek",
+          "summary": "A rival scholar of the Ashen Court, carrying a crown that hears broken promises.",
+          "description": "Kaelen arrived at Saltmere with a black lacquer case, a letter of passage, and no intention of telling the truth about either.\n\nHe and Elara disagree about almost everything, beginning with whether a map should record the world as it is or as it should have been.",
+          "tags": [
+            "rival",
+            "scholar",
+            "ashen court"
+          ],
+          "avatar": null,
+          "fields": {
+            "role": "Court Scholar",
+            "age": "24",
+            "pronouns": "he / him",
+            "appearance": "Sable coat, ink-black nails, an earring shaped like a falling star.",
+            "personality": "Sharp, elegant, more frightened than he looks.",
+            "motivation": "To return the Hollow Crown to the place it fell."
+          },
+          "createdAt": 1764115800000,
+          "updatedAt": 1765659600000
+        },
+        {
+          "id": "orla",
+          "type": "character",
+          "name": "Orla Thane",
+          "summary": "High Cartographer of the Lantern Guild. Elara's mentor and the keeper of the Long Survey.",
+          "description": "Orla maps the world by walking it. She has cross-country boots, a surveyor's eye, and a temper that arrives precisely on time.\n\nShe has been waiting ten years for someone to ask the right question about Torin's last map. She had hoped it would not be Elara.",
+          "tags": [
+            "mentor",
+            "cartographer",
+            "lantern guild"
+          ],
+          "avatar": null,
+          "fields": {
+            "role": "High Cartographer",
+            "age": "61",
+            "pronouns": "she / her",
+            "appearance": "Cropped white hair, ink-stained fingers, a coat with forty pockets.",
+            "personality": "Blunt, tireless, protective beneath the bluster.",
+            "motivation": "To finish the Long Survey before her knees give out."
+          },
+          "createdAt": 1764115860000,
+          "updatedAt": 1765659480000
+        },
+        {
+          "id": "emberfall",
+          "type": "location",
+          "name": "Emberfall Citadel",
+          "summary": "The cliffside capital of the Emberfall Range, lit by ten thousand lanterns.",
+          "description": "Emberfall was built upward because there was no room to build out. Its streets switchback along the cliffs, connected by stair-lifts and rope bridges. At dusk the Lantern Spire lights first, then the windows answer one by one.\n\nThe Veyne house sits near the Hollow Gate, where the old road leaves the city and does not come back.",
+          "tags": [
+            "capital",
+            "mountains",
+            "lantern guild"
+          ],
+          "avatar": null,
+          "fields": {
+            "region": "The Emberfall Range",
+            "climate": "Thin air, long winters, sudden clear light",
+            "danger": "Steep switchbacks and older grudges",
+            "sights": "The Lantern Spire, the Hollow Gate, the winter market"
+          },
+          "createdAt": 1764115920000,
+          "updatedAt": 1765659360000
+        },
+        {
+          "id": "glasswood",
+          "type": "location",
+          "name": "The Glasswood",
+          "summary": "A forest of translucent trees that remembers what it has witnessed.",
+          "description": "The trees of the Glasswood are not quite trees. Their sap runs clear, their leaves ring in the wind, and on certain evenings you can see old light moving inside the trunks.\n\nThe orchard at its heart belongs to the Veynes by an agreement nobody wrote down. The glass stags guard it anyway.",
+          "tags": [
+            "forest",
+            "glass",
+            "veynes"
+          ],
+          "avatar": null,
+          "fields": {
+            "region": "The Western Weald",
+            "climate": "Mild, misty, prone to glass storms",
+            "danger": "Paths that rearrange after rain",
+            "sights": "The Orchard of Echoes, the Chime Bridge"
+          },
+          "createdAt": 1764115980000,
+          "updatedAt": 1765659240000
+        },
+        {
+          "id": "highreach",
+          "type": "location",
+          "name": "Highreach Observatory",
+          "summary": "A brass-and-stone observatory cut into the highest pass of the north.",
+          "description": "Highreach is less a building than a promise the mountain agreed to keep. Its great lens tilts toward the sea; its lower floors are a warren of map rooms, guest cells, and a kitchen that is always warm.\n\nFrom the gallery, the world looks like a map that has not finished being drawn.",
+          "tags": [
+            "observatory",
+            "mountains",
+            "lantern guild"
+          ],
+          "avatar": null,
+          "fields": {
+            "region": "The Highreach Peaks",
+            "climate": "Ice, clear nights, thin bright air",
+            "danger": "Falling ice and long silences",
+            "sights": "The Great Lens, the Star Well, the map library"
+          },
+          "createdAt": 1764116040000,
+          "updatedAt": 1765659120000
+        },
+        {
+          "id": "saltmere",
+          "type": "location",
+          "name": "Saltmere Harbor",
+          "summary": "A salt-eaten port of stilt houses, where the tide keeps its own secrets.",
+          "description": "Saltmere trades in salt, glass, and rumours. Its streets are planks, its roofs are tarred canvas, and its oldest bell hangs under nine feet of water in the bay that tried to swallow it.\n\nEveryone in Saltmere has a story about the drowned bell ringing. No one agrees on what it means.",
+          "tags": [
+            "harbor",
+            "trade",
+            "salt"
+          ],
+          "avatar": null,
+          "fields": {
+            "region": "Saltmire Bay",
+            "climate": "Briny wind, sudden squalls, bright fog",
+            "danger": "Tides that lie and stairs that move",
+            "sights": "The Lantern Pier, the drowned bell, the night market"
+          },
+          "createdAt": 1764116100000,
+          "updatedAt": 1765659000000
+        },
+        {
+          "id": "cinderwaste",
+          "type": "location",
+          "name": "The Cinderwaste",
+          "summary": "An ashen plain where a fallen star burned a hole in the map.",
+          "description": "Nothing grows in the Cinderwaste except glass. The ash is warm a hand's depth down, even in winter, and at night the ground ticks as it cools.\n\nThe Ashen Court built its halls around the crater. They say the crater is a door. They say it only opens outward.",
+          "tags": [
+            "waste",
+            "ash",
+            "ashen court"
+          ],
+          "avatar": null,
+          "fields": {
+            "region": "The Southeast Marches",
+            "climate": "Dry lightning, ashfall, hot ground",
+            "danger": "Glass shards, false roads, the Court's hospitality",
+            "sights": "The Fallen Star, the black roads, the Court of Ash"
+          },
+          "createdAt": 1764116160000,
+          "updatedAt": 1765658880000
+        },
+        {
+          "id": "lantern",
+          "type": "faction",
+          "name": "The Lantern Guild",
+          "summary": "Cartographers, archivists, and keepers of the world's most honest maps.",
+          "description": "The Guild began as a handful of surveyors who agreed that a road is a promise. Its members walk every line they draw. Its archives in Emberfall hold the only complete survey of the Shattered Coast.\n\nThe Guild is old, respected, and quietly afraid of what the Long Survey will show.",
+          "tags": [
+            "guild",
+            "cartographers",
+            "archives"
+          ],
+          "avatar": null,
+          "fields": {
+            "leader": "Orla Thane, High Cartographer",
+            "base": "Emberfall Citadel",
+            "ethos": "Never draw a road you have not walked.",
+            "rivals": "The Ashen Court"
+          },
+          "createdAt": 1764116220000,
+          "updatedAt": 1765658760000
+        },
+        {
+          "id": "veyne",
+          "type": "faction",
+          "name": "House Veyne",
+          "summary": "An old family of navigators, lantern-keepers, and stubborn survivors.",
+          "description": "House Veyne lit the first lantern on the Emberfall cliff and has never quite forgiven the city for growing around it. The family is wealthy in history and poor in ships.\n\nAldous holds the house together. Maelis holds it to the wider world. Elara, though she does not know it yet, holds its future.",
+          "tags": [
+            "house",
+            "navigators",
+            "veyne"
+          ],
+          "avatar": null,
+          "fields": {
+            "leader": "Aldous Veyne",
+            "base": "Emberfall Citadel",
+            "ethos": "Hold the line. Keep the light.",
+            "allies": "The Lantern Guild"
+          },
+          "createdAt": 1764116280000,
+          "updatedAt": 1765658640000
+        },
+        {
+          "id": "ashen",
+          "type": "faction",
+          "name": "The Ashen Court",
+          "summary": "Exiles who trade in ash-glass, secrets, and promises people wish they had kept.",
+          "description": "The Court rose from the ash-fall and learned to make beauty out of what was burned. Its nobles wear glass that holds the last light of ruined cities. Its envoys remember every word you owe them.\n\nThey are patient. They have had forty years to practise.",
+          "tags": [
+            "court",
+            "exiles",
+            "ash glass"
+          ],
+          "avatar": null,
+          "fields": {
+            "leader": "The Veiled Regent",
+            "base": "The Cinderwaste",
+            "ethos": "What the stars burned, we keep.",
+            "rivals": "The Lantern Guild"
+          },
+          "createdAt": 1764116340000,
+          "updatedAt": 1765658520000
+        },
+        {
+          "id": "emberwings",
+          "type": "creature",
+          "name": "Emberwings",
+          "summary": "Great coal-feathered birds that nest above Emberfall and remember faces.",
+          "description": "Emberwings are the size of a small horse and twice as proud. Their feathers shimmer with heat, and their calls sound like a struck anvil. The people of Emberfall leave offerings on the high ledges at midwinter.\n\nA bonded emberwing will follow one person for life. It is not a gentle honour.",
+          "tags": [
+            "birds",
+            "embers",
+            "bonded"
+          ],
+          "avatar": null,
+          "fields": {
+            "habitat": "The high ledges of the Emberfall Range",
+            "traits": "Heat-shimmer feathers, long memory, one-person bonds",
+            "temperament": "Proud, territorial, loyal to the point of ruin"
+          },
+          "createdAt": 1764116400000,
+          "updatedAt": 1765658400000
+        },
+        {
+          "id": "glassstags",
+          "type": "creature",
+          "name": "Glass Stags",
+          "summary": "Translucent deer whose antlers chime with the memory of old light.",
+          "description": "No one hunts glass stags. Not because it is forbidden, but because a stag that dies out of season shatters into a sound like a child calling your name.\n\nThey follow the orchard's edge at dusk. Maris leaves the gate open for them.",
+          "tags": [
+            "deer",
+            "glasswood",
+            "guardians"
+          ],
+          "avatar": null,
+          "fields": {
+            "habitat": "The Glasswood",
+            "traits": "Clear bodies, chiming antlers, hold old light",
+            "temperament": "Elusive, gentle, dangerous when startled"
+          },
+          "createdAt": 1764116460000,
+          "updatedAt": 1765658280000
+        },
+        {
+          "id": "starcompass",
+          "type": "item",
+          "name": "The Starcompass",
+          "summary": "A brass compass without a needle that points toward places that want to be found.",
+          "description": "The Starcompass is older than the Guild and twice as secretive. Instead of north it finds wanting: the lost road, the buried door, the person who has been waiting. It grows warm before it answers and burns if it is lied to twice.\n\nSeraphine's grandfather carried it on the first Long Survey. Torin carried it on the last. Now it has chosen Elara.",
+          "tags": [
+            "artifact",
+            "navigation",
+            "veynes"
+          ],
+          "avatar": null,
+          "fields": {
+            "origin": "Forged from the first star-metal found on the coast",
+            "powers": "Finds unmapped places; refuses lies; burns when misused",
+            "keeper": "Elara Veyne"
+          },
+          "createdAt": 1764116520000,
+          "updatedAt": 1765658160000
+        },
+        {
+          "id": "hollowcrown",
+          "type": "item",
+          "name": "The Hollow Crown",
+          "summary": "A circlet of black ash-glass that lets its wearer hear promises people have broken.",
+          "description": "The Crown was made from the first fallen star and has been borrowed, stolen, and sworn over ever since. It makes a ruler very good at knowing who will betray them, and very bad at being trusted.\n\nKaelen wears it in a lacquer box. He has not yet been brave enough to put it on.",
+          "tags": [
+            "artifact",
+            "ash glass",
+            "court"
+          ],
+          "avatar": null,
+          "fields": {
+            "origin": "Cut from the Fallen Star in the Cinderwaste",
+            "powers": "Hears broken oaths; reveals a lie by its weight",
+            "keeper": "Kaelen Draek"
+          },
+          "createdAt": 1764116580000,
+          "updatedAt": 1765658040000
+        },
+        {
+          "id": "longthaw",
+          "type": "lore",
+          "name": "The Long Thaw",
+          "summary": "The century the ice seas opened, drowning the old roads and the maps that remembered them.",
+          "description": "Before the Long Thaw, the coast was a single road from Saltmere to the southern isles. When the ice broke, the road went under, and with it the guildhalls, the bell towers, and the names of half the world.\n\nEvery map of the Shattered Coast begins with an apology to the places that were lost.",
+          "tags": [
+            "history",
+            "seas",
+            "old roads"
+          ],
+          "avatar": null,
+          "fields": {
+            "era": "Three centuries before the Lantern Guild",
+            "source": "The Salt Codex, first folio"
+          },
+          "createdAt": 1764116640000,
+          "updatedAt": 1765657920000
+        },
+        {
+          "id": "oath",
+          "type": "lore",
+          "name": "The Cartographer's Oath",
+          "summary": "The vow spoken by every Lantern Guild surveyor before they draw their first line.",
+          "description": "*I will not draw a road I have not walked. I will not name a place I have not listened to. I will mark what I know and leave blank what I do not, so that the blank may be forgiven.*\n\nThe oath is short enough to remember and long enough to ruin a life. Torin added a line the Guild never approved: *I will come back to finish the map.*",
+          "tags": [
+            "guild",
+            "oath",
+            "tradition"
+          ],
+          "avatar": null,
+          "fields": {
+            "era": "Since the founding of the Lantern Guild",
+            "source": "Spoken over a blank sheet"
+          },
+          "createdAt": 1764116700000,
+          "updatedAt": 1765657800000
+        },
+        {
+          "id": "fallingstars",
+          "type": "event",
+          "name": "The Night of Falling Stars",
+          "summary": "The night the sky broke over the southeast and left the Cinderwaste behind.",
+          "description": "Forty years ago, a rain of stars fell on the southeast plain. The ash buried three villages and the old survey road. When the smoke cleared, the Ashen Court had already begun to build.\n\nThe Guild burned its southeastern maps the same week. Officially, they were out of date.",
+          "tags": [
+            "history",
+            "ash",
+            "disaster"
+          ],
+          "avatar": null,
+          "fields": {
+            "date": "13 Emberfall, forty years past",
+            "outcome": "The Cinderwaste was made; the Ashen Court rose.",
+            "participants": "The Lantern Guild, the first exiles, the old coastal towns"
+          },
+          "createdAt": 1764116760000,
+          "updatedAt": 1765657680000
+        },
+        {
+          "id": "lanternfair",
+          "type": "event",
+          "name": "The Lantern Fair",
+          "summary": "A week of trade, stories, and old grudges held every autumn at Emberfall.",
+          "description": "For one week a year the switchbacks of Emberfall fill with merchants, cartographers, and people who have not seen one another since the last fair. Lanterns are lit at dusk and kept burning until the stories run out.\n\nIt is the only time the Guild opens its archives to outsiders, and the only time House Veyne opens all its doors.",
+          "tags": [
+            "festival",
+            "emberfall",
+            "tradition"
+          ],
+          "avatar": null,
+          "fields": {
+            "date": "Each autumn equinox",
+            "outcome": "Old alliances are renewed, and a few new ones made.",
+            "participants": "The Lantern Guild, House Veyne, anyone with a story"
+          },
+          "createdAt": 1764116820000,
+          "updatedAt": 1765657560000
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "from": "aldous",
+          "to": "torin",
+          "kind": "parent"
+        },
+        {
+          "id": "r2",
+          "from": "seraphine",
+          "to": "torin",
+          "kind": "parent"
+        },
+        {
+          "id": "r3",
+          "from": "aldous",
+          "to": "maelis",
+          "kind": "parent"
+        },
+        {
+          "id": "r4",
+          "from": "seraphine",
+          "to": "maelis",
+          "kind": "parent"
+        },
+        {
+          "id": "r5",
+          "from": "torin",
+          "to": "elara",
+          "kind": "parent"
+        },
+        {
+          "id": "r6",
+          "from": "maris",
+          "to": "elara",
+          "kind": "parent"
+        },
+        {
+          "id": "r7",
+          "from": "torin",
+          "to": "fen",
+          "kind": "parent"
+        },
+        {
+          "id": "r8",
+          "from": "maris",
+          "to": "fen",
+          "kind": "parent"
+        },
+        {
+          "id": "r9",
+          "from": "maelis",
+          "to": "rowan",
+          "kind": "parent"
+        },
+        {
+          "id": "r10",
+          "from": "corvin",
+          "to": "rowan",
+          "kind": "parent"
+        },
+        {
+          "id": "r11",
+          "from": "aldous",
+          "to": "seraphine",
+          "kind": "spouse"
+        },
+        {
+          "id": "r12",
+          "from": "torin",
+          "to": "maris",
+          "kind": "spouse"
+        },
+        {
+          "id": "r13",
+          "from": "maelis",
+          "to": "corvin",
+          "kind": "spouse"
+        },
+        {
+          "id": "r14",
+          "from": "torin",
+          "to": "maelis",
+          "kind": "sibling"
+        },
+        {
+          "id": "r15",
+          "from": "elara",
+          "to": "fen",
+          "kind": "sibling"
+        },
+        {
+          "id": "r16",
+          "from": "orla",
+          "to": "elara",
+          "kind": "mentor"
+        },
+        {
+          "id": "r17",
+          "from": "orla",
+          "to": "kaelen",
+          "kind": "mentor"
+        },
+        {
+          "id": "r18",
+          "from": "elara",
+          "to": "rowan",
+          "kind": "ally"
+        },
+        {
+          "id": "r19",
+          "from": "kaelen",
+          "to": "elara",
+          "kind": "rival"
+        },
+        {
+          "id": "r20",
+          "from": "torin",
+          "to": "lantern",
+          "kind": "member"
+        },
+        {
+          "id": "r21",
+          "from": "elara",
+          "to": "lantern",
+          "kind": "member"
+        },
+        {
+          "id": "r22",
+          "from": "orla",
+          "to": "lantern",
+          "kind": "member"
+        },
+        {
+          "id": "r23",
+          "from": "fen",
+          "to": "lantern",
+          "kind": "member"
+        },
+        {
+          "id": "r24",
+          "from": "aldous",
+          "to": "veyne",
+          "kind": "member"
+        },
+        {
+          "id": "r25",
+          "from": "maris",
+          "to": "veyne",
+          "kind": "member"
+        },
+        {
+          "id": "r26",
+          "from": "maelis",
+          "to": "ashen",
+          "kind": "member"
+        },
+        {
+          "id": "r27",
+          "from": "kaelen",
+          "to": "ashen",
+          "kind": "member"
+        },
+        {
+          "id": "r28",
+          "from": "lantern",
+          "to": "ashen",
+          "kind": "enemy"
+        },
+        {
+          "id": "r29",
+          "from": "veyne",
+          "to": "lantern",
+          "kind": "ally"
+        },
+        {
+          "id": "r30",
+          "from": "lantern",
+          "to": "emberfall",
+          "kind": "located"
+        },
+        {
+          "id": "r31",
+          "from": "veyne",
+          "to": "emberfall",
+          "kind": "located"
+        },
+        {
+          "id": "r32",
+          "from": "ashen",
+          "to": "cinderwaste",
+          "kind": "located"
+        },
+        {
+          "id": "r33",
+          "from": "orla",
+          "to": "highreach",
+          "kind": "located"
+        },
+        {
+          "id": "r34",
+          "from": "maris",
+          "to": "glasswood",
+          "kind": "located"
+        },
+        {
+          "id": "r35",
+          "from": "rowan",
+          "to": "glasswood",
+          "kind": "located"
+        },
+        {
+          "id": "r36",
+          "from": "emberwings",
+          "to": "emberfall",
+          "kind": "located"
+        },
+        {
+          "id": "r37",
+          "from": "glassstags",
+          "to": "glasswood",
+          "kind": "located"
+        },
+        {
+          "id": "r38",
+          "from": "kaelen",
+          "to": "saltmere",
+          "kind": "located"
+        },
+        {
+          "id": "r39",
+          "from": "elara",
+          "to": "starcompass",
+          "kind": "bond"
+        },
+        {
+          "id": "r40",
+          "from": "kaelen",
+          "to": "hollowcrown",
+          "kind": "bond"
+        },
+        {
+          "id": "r41",
+          "from": "fallingstars",
+          "to": "cinderwaste",
+          "kind": "custom",
+          "label": "scarred"
+        },
+        {
+          "id": "r42",
+          "from": "longthaw",
+          "to": "saltmere",
+          "kind": "custom",
+          "label": "drowned the old city"
+        },
+        {
+          "id": "r43",
+          "from": "oath",
+          "to": "lantern",
+          "kind": "custom",
+          "label": "guides"
+        },
+        {
+          "id": "r44",
+          "from": "emberwings",
+          "to": "elara",
+          "kind": "custom",
+          "label": "watch over"
+        }
+      ],
+      "maps": [
+        {
+          "id": "shattered-coast",
+          "name": "The Shattered Coast",
+          "image": "/api/assets/emberwing-map.svg",
+          "createdAt": 1764115200000,
+          "updatedAt": 1765660800000,
+          "pins": [
+            {
+              "id": "pin-highreach",
+              "entityId": "highreach",
+              "x": 0.7,
+              "y": 0.24,
+              "label": null,
+              "note": "A lens of ice, trained on the dark."
+            },
+            {
+              "id": "pin-emberfall",
+              "entityId": "emberfall",
+              "x": 0.52,
+              "y": 0.36,
+              "label": null,
+              "note": "Ten thousand lanterns; one long memory."
+            },
+            {
+              "id": "pin-glasswood",
+              "entityId": "glasswood",
+              "x": 0.33,
+              "y": 0.56,
+              "label": null,
+              "note": "The orchard keeps its own maps."
+            },
+            {
+              "id": "pin-saltmere",
+              "entityId": "saltmere",
+              "x": 0.286,
+              "y": 0.77,
+              "label": null,
+              "note": "The drowned bell is still down there."
+            },
+            {
+              "id": "pin-cinderwaste",
+              "entityId": "cinderwaste",
+              "x": 0.74,
+              "y": 0.68,
+              "label": null,
+              "note": "The ash is warm a hand's depth down."
+            }
+          ]
+        }
+      ],
+      "graphPositions": {}
+    }
+  ]
+}

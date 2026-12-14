@@ -1,0 +1,5 @@
+#!/bin/sh
+# Launch the Inkwood server that ships inside this AppImage.
+HERE=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+APPDIR=$(CDPATH= cd -- "$HERE/../.." && pwd)
+exec "$HERE/inkwood-server" --resources "$APPDIR/usr/share/inkwood" "$@"

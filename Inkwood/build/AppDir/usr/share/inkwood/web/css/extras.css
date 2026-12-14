@@ -1,0 +1,166 @@
+/* ============================================================
+   Inkwood — view-module finishing touches
+   ============================================================ */
+
+/* ---------- Graph: hidden types + selected card ---------- */
+.gnode.off,
+.glink.off { display: none; }
+.gnode .node-label.culled { opacity: 0; }
+.gnode:hover .node-label.culled,
+.gnode.selected .node-label.culled { opacity: 1; }
+
+.graph-selected {
+  display: none;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+.graph-selected.open { display: block; animation: fade-in 0.2s var(--ease); }
+.graph-selected-head { display: flex; align-items: center; gap: 7px; }
+.graph-selected-head .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex: none;
+  background: var(--chip-color, var(--accent));
+  box-shadow: 0 0 7px color-mix(in srgb, var(--chip-color, var(--accent)) 65%, transparent);
+}
+.graph-selected-head strong {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 520;
+  letter-spacing: -0.005em;
+}
+.graph-selected-clear {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 21px;
+  height: 21px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-faint);
+  transition: color 0.15s, background 0.15s;
+}
+.graph-selected-clear:hover { color: var(--text); background: var(--surface-2); }
+.graph-selected-summary {
+  margin: 6px 0 10px;
+  font-size: 10.5px;
+  line-height: 1.55;
+  color: var(--text-faint);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ---------- Writing desk: mobile chapter switcher ---------- */
+.mobile-chapter-picker { display: none; align-items: center; gap: 7px; margin-bottom: 9px; }
+.mobile-chapter-picker .select-wrap { flex: 1; min-width: 0; }
+.mobile-chapter-picker .select { width: 100%; height: 34px; font-size: 11px; }
+.mobile-chapter-picker .icon-btn { width: 34px; height: 34px; flex: none; }
+@media (max-width: 760px) {
+  .mobile-chapter-picker { display: block; }
+}
+
+/* ---------- Atlas: pins keep a constant screen size while zooming ---------- */
+.map-pin {
+  transform: translate(-50%, -50%) scale(var(--pin-inv, 1));
+}
+.map-pin.dragging { transition: none; }
+
+/* ---------- Atmosphere: accent swatches ---------- */
+.accent-swatches { display: flex; align-items: center; gap: 7px; margin-top: 12px; flex-wrap: wrap; }
+.accent-swatch {
+  width: 23px;
+  height: 23px;
+  flex: none;
+  border-radius: 50%;
+  border: 2px solid color-mix(in srgb, var(--bg) 70%, transparent);
+  background: var(--sw, var(--accent));
+  box-shadow: 0 0 0 1px var(--border);
+  transition: transform 0.22s var(--ease-spring), box-shadow 0.22s;
+}
+.accent-swatch:hover { transform: translateY(-2px) scale(1.08); }
+.accent-swatch.active {
+  box-shadow:
+    0 0 0 2px var(--bg),
+    0 0 0 3.5px var(--sw, var(--accent)),
+    0 0 12px color-mix(in srgb, var(--sw, var(--accent)) 45%, transparent);
+}
+
+/* ---------- Closed screen (quit) ---------- */
+.closed-screen {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 32px;
+  background:
+    radial-gradient(700px 520px at 50% 0%, color-mix(in srgb, var(--accent) 6%, transparent), transparent 65%),
+    var(--bg);
+}
+.closed-card {
+  width: min(430px, 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+  padding: 46px 38px 40px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, var(--surface) 72%, transparent);
+  box-shadow: 0 40px 90px -50px rgba(0, 0, 0, 0.8);
+}
+.closed-card .brand-mark {
+  width: 64px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  border-radius: 19px;
+  color: var(--accent);
+  background: linear-gradient(150deg, #263b2c, #101a14);
+  border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  margin-bottom: 4px;
+}
+.closed-card h1 {
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 480;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+}
+.closed-card p {
+  font-family: var(--font-read);
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--text-dim);
+  margin-bottom: 6px;
+}
+
+.closed-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  padding: 9px 15px;
+  border-radius: 99px;
+  border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+  background: var(--accent-soft);
+  color: var(--accent-2);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+/* ---------- Layering: dialogs must sit above the atmosphere panel ---------- */
+.overlay { z-index: 700; }
+.menu { z-index: 720; }

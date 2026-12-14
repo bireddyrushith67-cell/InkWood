@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Inkwood
+GenericName=Writing Atelier
+Comment=Where stories take root. Write manuscripts and build worlds.
+Exec=inkwood
+Icon=inkwood
+Terminal=false
+StartupNotify=false
+Categories=Office;WordProcessor;
+Keywords=writing;novel;fiction;worldbuilding;manuscript;story;
+X-AppImage-Version=1.0.0
